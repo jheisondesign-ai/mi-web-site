@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jheison Design · Diseño gráfico, iconos, imágenes y tipografías</title>
+<meta name="description" content="Diseño de marcas y publicidad, edición de video y recursos creativos: iconos, imágenes y tipografías.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Space+Mono:wght@400;700&family=Fraunces:ital,wght@1,700&family=Caveat:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#030216; --lime:#C8EA00; --white:#FFFFFF; --soft:#B9B8C7;
+  --f-title:"Dela Gothic One",Impact,system-ui,sans-serif;
+  --f-body:"Space Mono",ui-monospace,Menlo,Consolas,monospace;
+  --glass-dark:rgba(255,255,255,.07); --glass-dark-line:rgba(255,255,255,.22);
+  --glass-light:rgba(255,255,255,.55); --glass-light-line:rgba(255,255,255,.9);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--night);color:var(--white);font:400 1rem/1.75 var(--f-body)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 1.25rem}
+h1,h2,h3{font-family:var(--f-title);font-weight:400;line-height:1.1;margin:0 0 1rem}
+h2{font-size:clamp(1.8rem,5vw,3rem)}
+h3{font-size:1.2rem}
+p{margin:0 0 1rem;max-width:60ch}
+section{padding:5rem 0}
+.dark{background:var(--night);color:var(--white)}
+.dark .muted{color:var(--soft)}
+.light{background:#F2F2F4 url("assets/ladrillo.jpg") center/cover;color:var(--night)}
+.light .muted{color:#4A4960}
+/* Cabecera */
+header{position:sticky;top:0;z-index:5;background:rgba(3,2,22,.72);backdrop-filter:blur(18px) saturate(160%);-webkit-backdrop-filter:blur(18px) saturate(160%);border-bottom:1px solid var(--glass-dark-line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:.7rem;padding-bottom:.7rem;flex-wrap:wrap}
+header img{height:38px;width:auto;display:block}
+nav{display:flex;gap:1.25rem;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--soft);font-weight:700}
+nav a:hover{color:var(--lime)}
+/* Hero */
+.hero{position:relative;overflow:hidden;padding-top:4rem}
+.hero::before{content:"";position:absolute;width:520px;height:520px;right:-140px;top:-120px;background:radial-gradient(circle,rgba(200,234,0,.28),transparent 65%);pointer-events:none}
+.tester{width:100%;border:0;border-bottom:3px solid var(--lime);background:transparent;color:var(--white);padding:.25rem 0;font-family:var(--f-title);font-size:clamp(2rem,8.5vw,5.5rem);line-height:1.1}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;margin:1.25rem 0 2.5rem}
+.chip{border:1px solid var(--glass-dark-line);background:var(--glass-dark);color:var(--white);border-radius:999px;padding:.4rem 1rem;font:700 .9rem var(--f-body);cursor:pointer;backdrop-filter:blur(12px)}
+.chip[aria-pressed="true"]{background:var(--lime);border-color:var(--lime);color:var(--night)}
+.btn{display:inline-block;background:var(--lime);color:var(--night);font-weight:700;text-decoration:none;padding:.85rem 1.5rem;border-radius:999px}
+.btn.alt{background:var(--glass-dark);color:var(--white);border:1px solid var(--glass-dark-line);margin-left:.5rem;backdrop-filter:blur(12px)}
+.btn:hover{filter:brightness(1.08)}
+/* Vidrio */
+.glass{border-radius:22px;backdrop-filter:blur(24px) saturate(180%);-webkit-backdrop-filter:blur(24px) saturate(180%)}
+.light .glass{background:var(--glass-light);border:1px solid var(--glass-light-line);box-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 18px 40px -16px rgba(3,2,22,.28)}
+.dark .glass{background:var(--glass-dark);border:1px solid var(--glass-dark-line);box-shadow:0 1px 0 rgba(255,255,255,.18) inset,0 24px 50px -20px rgba(0,0,0,.7)}
+.ico{width:44px;height:44px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+/* Servicios */
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.25rem;margin-top:2rem}
+.service{padding:1.5rem}
+.service .ico{width:52px;height:52px;padding:10px;border-radius:16px;background:var(--night);color:var(--lime);margin-bottom:1rem;stroke-width:1.8}
+.service p{margin:0;font-size:.92rem}
+/* Tienda */
+.shop{position:relative;overflow:hidden}
+.shop::before,.shop::after{content:"";position:absolute;border-radius:50%;pointer-events:none}
+.shop::before{width:480px;height:480px;left:-160px;top:20%;background:radial-gradient(circle,rgba(200,234,0,.22),transparent 65%)}
+.shop::after{width:420px;height:420px;right:-120px;bottom:-60px;background:radial-gradient(circle,rgba(120,90,255,.28),transparent 65%)}
+.shop .wrap{position:relative;z-index:1}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem;margin-top:2rem}
+.product{display:flex;flex-direction:column;overflow:hidden}
+.preview{height:200px;display:flex;align-items:center;justify-content:center;padding:1.25rem}
+.product-body{padding:1.25rem 1.5rem 1.5rem;display:flex;flex-direction:column;flex:1}
+.product-body p{color:var(--soft);flex:1;font-size:.92rem}
+.icons{display:grid;grid-template-columns:repeat(4,1fr);gap:.75rem;width:100%}
+.icons span{aspect-ratio:1;display:flex;align-items:center;justify-content:center;border-radius:16px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.2);box-shadow:0 1px 0 rgba(255,255,255,.2) inset;color:var(--lime)}
+.icons .ico{width:60%;height:60%}
+.imgs{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;width:100%;height:100%}
+.imgs span{border-radius:14px}
+.imgs span:nth-child(1){background:linear-gradient(135deg,#C8EA00,#030216)}
+.imgs span:nth-child(2){background:linear-gradient(200deg,#7A5AFF,#030216)}
+.imgs span:nth-child(3){background:linear-gradient(45deg,#C8EA00,#7A5AFF)}
+.fonts{display:flex;flex-direction:column;text-align:center;line-height:1.15;gap:.2rem}
+.buy{align-self:flex-start;background:var(--lime);color:var(--night);padding:.6rem 1.2rem;border-radius:999px;font-weight:700;text-decoration:none}
+/* Sobre mí */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+.about .glass{padding:1.75rem}
+@media (max-width:720px){.about{grid-template-columns:1fr}}
+/* Contacto */
+.contact{background:var(--lime);color:var(--night)}
+.contact a.big{display:inline-block;font-family:var(--f-title);font-size:clamp(1.3rem,4.5vw,2.4rem);word-break:break-all;margin-bottom:1rem}
+footer{padding:2rem 0;border-top:1px solid var(--glass-dark-line);color:var(--soft);font-size:.85rem}
+footer .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+footer img{height:30px;width:auto}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-brand" viewBox="0 0 24 24"><path d="M12 2l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/></symbol>
+  <symbol id="i-mega" viewBox="0 0 24 24"><path d="M3 10v4l4 1 11 5V5L7 9z"/><path d="M7 15l1 5h3l-1-4"/></symbol>
+  <symbol id="i-social" viewBox="0 0 24 24"><path d="M12 20s-8-5-8-11a4.5 4.5 0 018-3 4.5 4.5 0 018 3c0 6-8 11-8 11z"/></symbol>
+  <symbol id="i-web" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></symbol>
+  <symbol id="i-video" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v10H3z"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-7 8-7s8 3 8 7"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20h16M6 20V10M12 20V4M18 20v-7"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/></symbol>
+</svg>
+
+<header>
+  <div class="wrap">
+    <a href="#inicio" aria-label="Jheison Design, inicio"><img src="assets/logo.png" alt="Jheison Design"></a>
+    <nav aria-label="Principal">
+      <a href="#servicios">Servicios</a>
+      <a href="#tienda">Tienda</a>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+  <section class="hero dark">
+    <div class="wrap">
+      <p class="muted">Prueba una tipografía. Escribe lo que quieras:</p>
+      <input id="tester" class="tester" type="text" value="Tu marca, bien dicha" aria-label="Texto de prueba">
+      <div class="chips" role="group" aria-label="Elegir tipografía">
+        <button class="chip" data-font='"Dela Gothic One"' data-w="400" data-s="normal" aria-pressed="true">Dela Gothic</button>
+        <button class="chip" data-font='"Space Mono"' data-w="700" data-s="normal" aria-pressed="false">Space Mono</button>
+        <button class="chip" data-font='"Fraunces"' data-w="700" data-s="italic" aria-pressed="false">Fraunces</button>
+        <button class="chip" data-font='"Caveat"' data-w="700" data-s="normal" aria-pressed="false">Caveat</button>
+      </div>
+      <p>Diseño marcas y publicidad desde hace más de 15 años, y vendo los recursos que uso en mis proyectos: iconos, imágenes y tipografías.</p>
+      <a class="btn" href="#contacto">Pedir una cotización</a>
+      <a class="btn alt" href="#tienda">Ver la tienda</a>
+    </div>
+  </section>
+
+  <section id="servicios" class="light">
+    <div class="wrap">
+      <h2>Servicios de diseño</h2>
+      <p class="muted">Desde el primer boceto hasta los archivos finales.</p>
+      <div class="services">
+        <div class="glass service"><svg class="ico"><use href="#i-brand"/></svg><h3>Marcas y logotipos</h3><p>Logotipo, paleta, tipografías y manual de marca listo para usar.</p></div>
+        <div class="glass service"><svg class="ico"><use href="#i-mega"/></svg><h3>Publicidad</h3><p>Folletos, flyers, anuncios y piezas para impresión y redes.</p></div>
+        <div class="glass service"><svg class="ico"><use href="#i-social"/></svg><h3>Redes sociales</h3><p>Plantillas, calendarios de contenido y piezas para tus publicaciones.</p></div>
+        <div class="glass service"><svg class="ico"><use href="#i-web"/></svg><h3>Diseño web</h3><p>Sitios claros y rápidos que funcionan en celular y computadora.</p></div>
+        <div class="glass service"><svg class="ico"><use href="#i-video"/></svg><h3>Edición de video</h3><p>Cortes, rótulos y animaciones para anuncios y contenido.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tienda" class="shop dark">
+    <div class="wrap">
+      <h2>Tienda de recursos creativos</h2>
+      <p class="muted">Archivos listos para descargar y usar en tus proyectos.</p>
+      <div class="products">
+
+        <article class="glass product">
+          <div class="preview">
+            <div class="icons" aria-hidden="true">
+              <span><svg class="ico"><use href="#i-home"/></svg></span>
+              <span><svg class="ico"><use href="#i-user"/></svg></span>
+              <span><svg class="ico"><use href="#i-mail"/></svg></span>
+              <span><svg class="ico"><use href="#i-social"/></svg></span>
+              <span><svg class="ico"><use href="#i-clock"/></svg></span>
+              <span><svg class="ico"><use href="#i-chart"/></svg></span>
+              <span><svg class="ico"><use href="#i-star"/></svg></span>
+              <span><svg class="ico"><use href="#i-phone"/></svg></span>
+            </div>
+          </div>
+          <div class="product-body">
+            <h3>Iconos</h3>
+            <p>Paquetes de iconos en SVG y PNG, editables en Photoshop, Illustrator y Figma.</p>
+            <a class="buy" href="#contacto">Ver paquetes</a>
+          </div>
+        </article>
+
+        <article class="glass product">
+          <div class="preview"><div class="imgs" aria-hidden="true"><span></span><span></span><span></span></div></div>
+          <div class="product-body">
+            <h3>Imágenes</h3>
+            <p>Fondos, texturas e ilustraciones en alta resolución para tus diseños y redes.</p>
+            <a class="buy" href="#contacto">Ver colecciones</a>
+          </div>
+        </article>
+
+        <article class="glass product">
+          <div class="preview">
+            <div class="fonts" aria-hidden="true">
+              <span style="font:400 2rem 'Dela Gothic One'">Aa Bb Cc</span>
+              <span style="font:700 1.8rem 'Space Mono'">Aa Bb Cc</span>
+              <span style="font:italic 700 2rem 'Fraunces'">Aa Bb Cc</span>
+            </div>
+          </div>
+          <div class="product-body">
+            <h3>Tipografías</h3>
+            <p>Fuentes en OTF y TTF para usar en Word, Excel, Photoshop y otros programas.</p>
+            <a class="buy" href="#contacto">Ver tipografías</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="sobre-mi" class="light">
+    <div class="wrap about">
+      <div>
+        <h2>Sobre mí</h2>
+        <p class="muted">Soy Jhei, diseñador gráfico y editor de video.</p>
+      </div>
+      <div class="glass">
+        <p>Llevo más de 15 años creando marcas y publicidad para negocios de distintos rubros. Trabajo en español, inglés y portugués, así que puedo atender a clientes en cualquiera de estos idiomas.</p>
+        <p style="margin:0">Me ocupo del proceso completo: del boceto a los archivos finales listos para imprimir o publicar.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto" class="contact">
+    <div class="wrap">
+      <h2>Cuéntame tu proyecto</h2>
+      <p>Escríbeme con lo que necesitas y te respondo con una propuesta.</p>
+      <!-- CAMBIA este correo por el tuyo -->
+      <a class="big" href="mailto:tucorreo@ejemplo.com">tucorreo@ejemplo.com</a>
+      <p><!-- CAMBIA el número de WhatsApp (con código de país, sin + ni espacios) -->
+      <a href="https://wa.me/00000000000">Escribir por WhatsApp</a></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="assets/logo.png" alt="Jheison Design">
+    <span>© <span id="year">2026</span> Jheison Design. Todos los derechos reservados.</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var input=document.getElementById('tester');
+  var chips=document.querySelectorAll('.chip');
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(o){o.setAttribute('aria-pressed','false')});
+      c.setAttribute('aria-pressed','true');
+      input.style.fontFamily=c.dataset.font+',sans-serif';
+      input.style.fontWeight=c.dataset.w;
+      input.style.fontStyle=c.dataset.s;
+    });
+  });
+  document.getElementById('year').textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
